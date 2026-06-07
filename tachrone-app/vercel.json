@@ -1,0 +1,10 @@
+{
+  "buildCommand": "cd ../tachrone-app && npm run build",
+  "outputDirectory": "tachrone-app/dist",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
